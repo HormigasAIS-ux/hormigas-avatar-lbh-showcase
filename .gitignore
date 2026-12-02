@@ -1,0 +1,42 @@
+# ==============================================================================
+# HormigasAIS Lounge — Frontera Soberana (.gitignore)
+# Aislamiento contra volcados externos, dependencias de terceros y datos locales
+# ==============================================================================
+
+# 1. Volcados crudos y feeds de plataformas externas (AI Lounge, scrapes, etc.)
+*ai-lounge*
+*lounge-dump*
+*scrape*
+*raw_html*
+external_feeds/
+third_party/
+vendor/
+
+# 2. Exportaciones de perfil y paquetes comprimidos (LinkedIn / importadores)
+*.zip
+*.tar.gz
+*.csv
+export/
+
+# 3. Credenciales, llaves y configuracion sensible local (Nodo A16 / Termux)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*secret*
+*token*
+.hormigas_secrets*
+
+# 4. Dependencias externas y cachés de ejecucion (Python / Node / OS)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+npm-debug.log*
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
