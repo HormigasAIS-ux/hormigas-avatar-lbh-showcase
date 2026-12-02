@@ -6,7 +6,7 @@ Swarm of 7 ants that exchange HMAC-SHA256-signed LBH frames and produce speech a
 > https://github.com/Thrumanshow/hormigas-avatar-lbh
 
 ## Status
-Experimental. No releases and no external users yet. Looking for feedback and integrations.
+Experimental. First release: [v0.1.0](https://github.com/Thrumanshow/hormigas-avatar-lbh/releases/tag/v0.1.0). No external users yet. Looking for feedback and integrations.
 
 ## Highlights
 - 7 agents communicating through signed LBH frames
@@ -37,6 +37,6 @@ Tracked in [issue #1](https://github.com/HormigasAIS-ux/hormigas-avatar-lbh-show
 ## License
 The documentation in this repository is licensed under **CC BY-NC-ND 4.0**. See [LICENSE](./LICENSE), the canonical copy in the [HormigasAIS Lounge repository](https://github.com/Thrumanshow/hormigasais-lounge/blob/main/LICENSE) and its [landing page](https://thrumanshow.github.io/hormigasais-lounge/).
 
-The licensing of the source code is handled separately in the source repository.
+The source code is licensed under **MPL-2.0**. See the [LICENSE](https://github.com/Thrumanshow/hormigas-avatar-lbh/blob/main/LICENSE) in the source repository.
 
 (c) 2025-2026 Cristhiam Leonardo Hernández Quiñonez (CLHQ) - HormigasAIS
