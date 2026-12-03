@@ -1,42 +1,28 @@
-# Hormigas Avatar LBH — Project page
+# Hormigas Avatar LBH
 
-Swarm of 7 ants that exchange HMAC-SHA256-signed LBH frames and produce speech audio, visemes and SVG frames for an avatar. Pure Python standard library; runs on Android via Termux.
+## Descripción
+Swarm of 7 agents exchanging HMAC-signed LBH frames to generate avatar speech and SVG frames. Python stdlib only, runs on Termux.
 
-> This repository is a **project page**. The source code lives at
-> https://github.com/Thrumanshow/hormigas-avatar-lbh
+## Contenido del proyecto
+A 7-agent swarm exchanging HMAC-signed LBH frames to generate avatar speech and SVG frames. Built with Python stdlib only and designed to run on Termux.
 
-## Status
-Experimental. First release: [v0.1.0](https://github.com/Thrumanshow/hormigas-avatar-lbh/releases/tag/v0.1.0). No external users yet. Looking for feedback and integrations.
+### Demostración en vivo (Termux)
+- YouTube Short Demo: https://youtube.com/shorts/fWUKqnOPuhc
 
-## Highlights
-- 7 agents communicating through signed LBH frames
-- Voice engine fallback: Piper → espeak-ng → sine tone
-- Contract limits: 280-char input, 15 s audio, 60 frames
-- Python standard library only
-
-## Run it (Termux)
-See the source repository for full instructions. Basic usage:
-
-    python scripts/run_cycle.py
-    python scripts/run_cycle.py "What is the node?" my-session
-
-## Security
-The HMAC key is stored outside the repository (default `~/.hormigas-avatar/lbh.key`, configurable with `LBH_KEY_PATH`). Never commit keys.
-
-## Roadmap
-Tracked in [issue #1](https://github.com/HormigasAIS-ux/hormigas-avatar-lbh-showcase/issues/1): About and topics, source-code license, demo, release v0.1.0, AI Lounge listing.
-
-## References
-- Source code: https://github.com/Thrumanshow/hormigas-avatar-lbh
-- LBH v2.0 spec (Zenodo): https://doi.org/10.5281/zenodo.19177759
-- PyPI: https://pypi.org/project/lbh-sdk/
-- npm: https://www.npmjs.com/package/lbh-sdk-hormigasais
+### Repositorio y referencias
+- Showcase repository: https://github.com/HormigasAIS-ux/hormigas-avatar-lbh-showcase
+- Source repository: https://github.com/Thrumanshow/hormigas-avatar-lbh
+- Project showcase / web index: https://thrumanshow.github.io/hormigasais-lounge/
 - AI Lounge profile: https://ai.lounge.ai/@thrumanshow
-- HormigasAIS Lounge: https://thrumanshow.github.io/hormigasais-lounge/
+- Docs license (CC BY-NC-ND 4.0): https://github.com/Thrumanshow/hormigasais-lounge/blob/main/LICENSE
 
-## License
-The documentation in this repository is licensed under **CC BY-NC-ND 4.0**. See [LICENSE](./LICENSE), the canonical copy in the [HormigasAIS Lounge repository](https://github.com/Thrumanshow/hormigasais-lounge/blob/main/LICENSE) and its [landing page](https://thrumanshow.github.io/hormigasais-lounge/).
+### Topics y etiquetas
+- Topics: `lbh-protocol`, `edge-ai`, `multi-agent`, `termux`, `python`
+- Tags: `Agents`, `Edge AI`, `Voice`, `Protocol`
 
-The source code is licensed under **MPL-2.0**. See the [LICENSE](https://github.com/Thrumanshow/hormigas-avatar-lbh/blob/main/LICENSE) in the source repository.
-
-(c) 2025-2026 Cristhiam Leonardo Hernández Quiñonez (CLHQ) - HormigasAIS
+### Checklist del proyecto
+- [ ] Add About to the source repo
+- [ ] Decide and add a LICENSE to the source repo
+- [x] Record a short demo (Termux run_cycle) — https://youtube.com/shorts/fWUKqnOPuhc
+- [ ] Tag first release v0.1.0
+- [ ] Publish on AI Lounge and link back to the source repo
